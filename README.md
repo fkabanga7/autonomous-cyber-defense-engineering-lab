@@ -8,7 +8,7 @@ ACDRL is an independent applied research and engineering initiative investigatin
 - ACDRL builds a **domain-independent, advisory-only cyber-defense core**: it observes events, assesses risk and recommends actions; a safety gate can veto any action and every decision is audited.
 - The first testbed is **synthetic critical financial payment systems**; spacecraft and ground-segment systems are the second domain.
 - Research hypotheses (temporal context, uncertainty, constrained decisions, transfer) are tested through preregistered, reproducible experiments.
-- **Current status:** architecture documented (CORE-001); minimal core implemented and unit-tested (CORE-002, 11/11 tests); temporal context (CORE-003) specified, not implemented. **No experimental results yet.**
+- **Current status:** architecture documented (CORE-001); minimal core implemented and unit-tested (CORE-002, 11/11 tests; [evidence](evidence/CORE-002/)); temporal context (CORE-003) specified, not implemented. **No experimental results yet.**
 
 ```mermaid
 flowchart LR
@@ -24,7 +24,7 @@ flowchart LR
 ```bash
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```
-Requires Python 3.12 or later. Archived output of the first run: [`evidence/CORE-002`](evidence/CORE-002/CORE-002-test-output.txt).
+Requires Python 3.12 or later. Archived runs, environment note and SHA-256 hashes: [`evidence/CORE-002`](evidence/CORE-002/).
 
 ## Technical core: mathematics and artificial intelligence
 Mathematics and AI come first in the research design; the cybersecurity domains are the settings in which they are validated. The table below is the **planned technical scope**: only the deterministic core (CORE-002) is implemented today, and none of these methods has yet been evaluated.
@@ -68,7 +68,7 @@ Research claims must be supported by reproducible, preregistered experiments and
 Only authorized, isolated simulations and legally usable data are in scope. Never commit credentials, sensitive operational configurations, confidential financial records, or restricted spacecraft information. Do not target operational satellites, ground stations, or payment systems. The framework is advisory-only.
 
 ## Status
-**Phase 0 — governance and alignment.** CORE-001 is documented, CORE-002 is implemented and locally unit-tested (11/11), and CORE-003 is specified but not implemented. No experimental results have been reported yet.
+**Phase 0 — governance and alignment.** CORE-001 is documented, CORE-002 is implemented and locally unit-tested (11/11, [evidence](evidence/CORE-002/)), and CORE-003 is specified but not implemented. No experimental results have been reported yet.
 
 ## Language
 This repository is maintained in English only.
