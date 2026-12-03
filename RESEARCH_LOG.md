@@ -113,6 +113,17 @@ Chronological, append-only record of significant project decisions, milestones, 
 
 **Next:** Draft Part II of the master document; start the literature matrix; implement CORE-003.
 
+## 2026-12-03 — Evidence folder: environment note and hashes (ACDRL-EVID-001)
+**Decision:** Keep `evidence/CORE-002` small and verifiable: transcripts, a short environment note and SHA-256 hashes, linked from the README next to the 11/11 statement.
+
+**Authorization:** Project owner authorized these repository modifications on 2026-12-03.
+
+**Actions:** Added `evidence/CORE-002/ENVIRONMENT.md` and `evidence/CORE-002/SHA256SUMS.txt`; linked the folder from three README lines.
+
+**Research results:** None. Documentation and integrity record only.
+
+**Next:** Draft Part II of the master document; start the literature matrix; implement CORE-003.
+
 ## Log template
 ### YYYY-MM-DD — Milestone ID
 - **Question or decision:**
