@@ -98,6 +98,21 @@ Chronological, append-only record of significant project decisions, milestones, 
 
 **Next:** Recreate tag v0.1.0; run and record the CORE-002 unit tests from a clean tree in the new history (ACDRL-CORE-002-UT-003); continue with CORE-003.
 
+## 2026-12-03 — CORE-002 test run from a clean tree (ACDRL-CORE-002-UT-003)
+**Question:** Do the 11 CORE-002 unit tests pass on the owner's machine at a recorded Git revision, from a clean working tree? This is a new run, separate from UT-001 (2026-10-20) and UT-002 (2026-10-22), and it closes the gap noted on 2026-10-20, when the exact revision was not captured.
+
+**Evidence:** `evidence/CORE-002/CORE-002-run-20261203.txt`, produced on the owner's machine with `PYTHONPATH=src python -m unittest discover -s tests -v`. It records the date (2026-12-03 09:17:14 UTC), host (Darwin 24.6.0 arm64), Python 3.14.6, Git revision `a932e7c41dfa0b7d79ca4b728b17c5b0f12837d2`, a working-tree status of 0 entries, the command, and the full output: eleven tests marked `ok`, `Ran 11 tests`, `OK`. The capture was written outside the repository first, so it did not alter the tree it describes.
+
+**Authorization:** Project owner authorized these repository modifications on 2026-12-03.
+
+**Actions:** Added the capture file; registered it as ACDRL-EV-0003 in `EVIDENCE_REGISTER.md` and as UT-002 and UT-003 in `EXPERIMENT_REGISTRY.md`; fixed the evidence table, where a blank line separated the first two rows from the third.
+
+**Result / limitations:** 11/11 unit tests passed at the recorded revision. Owner-provided terminal output, not independently verified. Engineering check only: no detection quality, safety assurance, or cross-domain claim.
+
+**Git reference:** the pull request that adds this entry, merged to `main`.
+
+**Next:** Draft Part II of the master document; start the literature matrix; implement CORE-003.
+
 ## Log template
 ### YYYY-MM-DD — Milestone ID
 - **Question or decision:**
